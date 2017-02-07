@@ -1,1 +1,1 @@
-Welcome to the Repo2 wiki!
+Welcome to the Repo2 wiki
